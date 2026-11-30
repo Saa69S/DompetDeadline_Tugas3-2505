@@ -1,0 +1,31 @@
+# Maven build output
+target/
+dependency-reduced-pom.xml
+
+# Local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Logs
+*.log
+
+# Java / IDE generated files
+*.class
+*.jar
+*.war
+*.ear
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# VS Code: keep shared extension recommendations
+.vscode/*
+!.vscode/extensions.json
+
+# OS files
+.DS_Store
+Thumbs.db
