@@ -42,6 +42,9 @@ Mahasiswa memiliki dua kebutuhan yang perlu dikelola secara bersamaan, yaitu men
 
 > **Catatan:** Biaya tugas dihitung dari transaksi pengeluaran yang dihubungkan ke tugas. Versi kode ini belum memiliki kolom estimasi biaya pada tabel tugas.
 
+### Fitur Bonus
+Selain fitur utama, Dompet Deadline juga dilengkapi dengan fitur bonus berupa dashboard visual yang menampilkan ringkasan kondisi keuangan dan grafik kategori transaksi, pengingat tenggat tugas untuk membantu pengguna menyelesaikan tugas tepat waktu, serta fitur ekspor data transaksi ke format CSV agar data keuangan dapat disimpan dan diolah kembali menggunakan aplikasi spreadsheet.
+
 ## Demo Aplikasi
 ### Dashboard
 ![Dashboard Dompet Deadline](Output/Dashboard.png)
